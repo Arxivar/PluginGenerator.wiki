@@ -1,9 +1,3 @@
-
-
-
-
-## Home
-
 ### Classes
 
 * [ArxivarResourceService](classes/arxivarresourceservice.md)
