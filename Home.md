@@ -1,6 +1,6 @@
 ### Classes
 
-- [ArxivarResourceService](classes/arxivarresourceservice.md)
+- [ArxivarResourceService](classes/arxivarresourceservice)
 - [UserService](classes/userservice.md)
 
 ---
